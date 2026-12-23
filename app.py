@@ -53,7 +53,7 @@ with h1:
 with h2:
     st.markdown("**Find. Buy. Rent. Sell.**")
 with h3:
-    st.markdown("<div style='text-align:right;font-weight:800'>🟢 WhatsApp&nbsp; 93470 10222</div>", unsafe_allow_html=True)
+    st.markdown("<div style='text-align:right;font-weight:800'>🟢 WhatsApp&nbsp; 9177919352</div>", unsafe_allow_html=True)
 
 # Hero banner
 st.markdown("""
@@ -164,7 +164,7 @@ st.markdown('<div class="section-title">👍 Why Choose Hyderabad Property Hub?<
 why = st.columns(4)
 for col, title, desc in zip(why,
     ["🛡️ Verified Listings", "📍 Search Across", "🤝 Easy & Secure", "🎧 Dedicated Support"],
-    ["& Trusted Sellers", "Hyderabad & Surroundings", "Transactions", "(93470 10222)"]):
+    ["& Trusted Sellers", "Hyderabad & Surroundings", "Transactions", "(9177919352)"]):
     with col:
         with st.container(border=True):
             st.markdown(f"**{title}**")
